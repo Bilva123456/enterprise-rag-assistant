@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pypdf
+langchain
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+# install ONE provider package for the LLM you choose:
+langchain-openai
+# langchain-google-genai
+# langchain-anthropic
