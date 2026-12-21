@@ -27,3 +27,7 @@ Answer: "You get 12 days of paid sick leave per year [1]."
 
 A question the document does not cover, such as "What is the CEO salary?", returns
 "I couldn't find this in the uploaded documents."
+
+## Screenshots
+![Answer with citation](docs/answer.png)
+![Refusal](docs/refusal.png)
